@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionMyPages">
+        <div class="bg-home">
+            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/software-developer-img.png" class="home-img" />
+            <h1 class="home-heading">My Projects</h1>
+            <p class="home-para">These are a few of my Static Website projects that i have developed using HTML, CSS and Bootstrap</p>
+
+            <div class="d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/advanced-technologies-img.png" class="home-images m-2" onclick="display('sectionAdvancedTechnologies')" />
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-img.png" class="home-images m-2" onclick="display('sectionDiwali')" />
+            </div>
+            <div class="d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/food-img.png" class="home-images m-2" onclick="display('sectionMeal')" />
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/news-paper-img.png" class="home-images m-2" onclick="display('sectionNewsPaper')" />
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionAdvancedTechnologies">
+        <div class="tech-container d-flex flex-column justify-content-end">
+            <div class="tech-card-container ">
+                <h1 class="tech-card-heading">Advanced Technologies</h1>
+                <p class="tech-card-paragraph">Machinery and equipment developed from the application of scientific knowledge.</p>
+                <button class="tech-card-button1">Learn more</button>
+                <button class="tech-card-button2 btn btn-primary" onclick="display('sectionMyPages')">Back</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="sectionDiwali">
+        <div class="diwali-top-section">
+            <h1 class="diwali-top-heading">Celebrate Diwali with your loved one</h1>
+            <div class="diwali-bottom-card-section">
+                <div class="d-flex flex-row justify-content-center">
+                    <div class="diwali-card-items">
+                        <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/lamp-img.png" class="diwali-img-pro" />
+                        <h1 class="diwali-card-heading">Diwali Air Balloon</h1>
+                        <p class="diwali-card-cost">Rs.200</p>
+                    </div>
+                    <div class="diwali-card-items">
+                        <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/diya-img.png" class="diwali-img-pro" />
+                        <h1 class="diwali-card-heading">Diwali Lamp</h1>
+                        <p class="diwali-card-cost">Rs.60</p>
+                    </div>
+                </div>
+                <div class="d-flex flex-row justify-content-center">
+                    <div class="diwali-card-items">
+                        <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/firework-img.png" class="diwali-img-pro" />
+                        <h1 class="diwali-card-heading">sparklers</h1>
+                        <p class="diwali-card-cost">Rs.20</p>
+                    </div>
+                    <div class="diwali-card-items">
+                        <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/firecracker-img.png" class="diwali-img-pro" />
+                        <h1 class="diwali-card-heading">Fire Crackers</h1>
+                        <p class="diwali-card-cost">Rs.100</p>
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="display('sectionMyPages')">Back</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="sectionMeal">
+        <div class="meal-bg-container d-flex flex-column justify-content-end">
+            <div class="meal-bg-card">
+                <h1 class="meal-heading">Happy Meals</h1>
+                <p class="meal-paragraph">Discover the best foods over the 1,000 restarants</p>
+                <button class="meal-button">Book Now</button>
+                <button class="btn btn-primary" onclick="display('sectionMyPages')">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionNewsPaper">
+        <div class="news-bg-container d-flex flex-column justify-content-end">
+            <div class="news-card">
+                <h1 class="news-card-heading">NEWS OF THE DAY</h1>
+                <p class="news-card-heading2">iB Criket announces world's first Virtual Reality Criket League</p>
+                <p class="news-card-paragraph">iB Criket and Viu togehter have announced the World's first virtual reality cricket league featuring 12 international cricketers, who will be competung against each other for the iB Cricket Super Over League title in Mumbai. Iconic cricketers like Virender Sehwag, Suresh Raina, Brendon Mccullum will be competing in the league. </p>
+                <button class="news-button">Read more</button>
+                <button class="btn btn-primary" onclick="display('sectionMyPages')">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+</html>

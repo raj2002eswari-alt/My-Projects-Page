@@ -1,0 +1,208 @@
+
+.bg-home {
+    background-size: cover;
+    width: 50vw;
+    height: 100vh;
+    background-color: white;
+}
+
+.home-heading{
+    font-family: "Bree Serif";
+    font-size: 25px;
+    text-align: center;
+    color: #183b56;
+    font-weight: 500;
+}
+
+.home-para {
+    font-family: "Bree Serif";
+    font-size: 15px;
+    text-align: center;
+    color: #616e7c;
+}
+
+.home-img {
+    width: 50vw;
+    height: 35vh;
+}
+
+.home-images {
+    width: 170px;
+    height: 120px;
+    margin: 3px;
+}
+/*advanced-tech*/
+.tech-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/advanced-technologies-img.png');
+    background-size: cover;
+    height: 100vh;
+    width: 60vw;
+}
+.tech-card-container {
+    background-color: #ffffff;
+    height: 40vh;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 30px;
+}
+
+.tech-card-heading {
+    color: #5752ab;
+    font-family: "Bree Serif";
+    font-size: 30px;
+    text-align: left;
+    font-weight: 700;
+}
+.tech-card-paragraph {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 18px;
+}
+.tech-card-button1 {
+    background-color: #ffffff;
+    border-radius: 10px;
+    text-align: center;
+    font-family: "Roboto";
+    color: #171f46;
+    border-color: #d7dfe9;
+    font-size: 12px;
+    height: 40px;
+    width: 140px;
+    margin: 20px;
+}
+.tech-card-button2 {
+    background-color: #5752ab;
+    border-radius: 10px;
+    text-align: center;
+    font-family: "Roboto";
+    color: white;
+    border-color: #d7dfe9;
+    font-size: 12px;
+    height: 40px;
+    width: 100px;
+    margin: 5px;
+}
+/* diwali */
+.diwali-top-section {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-img.png');
+    background-size: cover;
+    height: 40vh;
+    width: 70vw;
+}
+.diwali-top-heading {
+    text-align: left;
+    font-family: "Caveat";
+    font-size: 30px;
+    font-weight: bold;
+    padding: 25px;
+    color: white;
+    width: 40vw;
+}
+.diwali-bottom-card-section {
+    background-color: #e6f6ff;
+    background-size: cover;
+    height: 70vh;
+    text-align: center;
+    padding: 15px;
+}
+.diwali-card-items {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    width: 30vw;
+    height: 25vh;
+    font-family: "Roboto";
+    font-size: 10px;
+}
+.diwali-img-pro {
+    height: 60px;
+    width: 70px;
+}
+.diwali-card-heading {
+    text-align: center;
+    color: #616e7c;
+    font-size: 15px;
+}
+.diwali-card-cost {
+    text-align: center;
+    color: #323f4b;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* meal */
+.meal-bg-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/food-img.png');
+    width: 70vw;
+    height: 100vh;
+    background-size: cover;
+}
+.meal-bg-card {
+    text-align: left;
+    color: #323f4b;
+    background-color: #f6c56e;
+    height: 35vh;
+    width: 70vw;
+    padding: 10px;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+.meal-heading {
+    font-family: "Bree Serif";
+    font-weight: 700;
+    font-size: 30px;
+    border-top-left-radius: 10px;
+}
+.meal-paragraph {
+    font-family: "Roboto";
+    font-size: 15px;
+    font-weight: 400;
+}
+.meal-button {
+    font-family: "Roboto";
+    font-size: 14px;
+    background-color: #ffffff;
+    width: 120px;
+    height: 40px;
+    border-radius: 4px;
+    border-color: transparent;
+}
+/* newsPage */
+.news-bg-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/news-paper-img.png');
+    background-size: cover;
+    height: 100vh;
+    width: 60vw;
+}
+.news-card {
+    background-color: #ffffff;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 25px;
+    text-align: left;
+    font-family: "Roboto";
+    height: 40vh;
+    width: 60vw;
+}
+.news-card-heading {
+    font-size: 14px;
+    color: #7b8794;
+}
+.news-card-heading2 {
+    font-size: 22px;
+    color: #323f4b;
+    font-weight: normal;
+}
+
+.news-card-paragraph {
+    font-size: 14px;
+    color: #7b8794;
+}
+.news-button {
+    font-size: 14px;
+    color: #ffffff;
+    border-radius: 10px;
+    background-color: #323f4b;
+    width: 140px;
+    height: 40px;
+}
